@@ -1,2 +1,11 @@
 # FedAlign-Robust-Federated-Learning-via-Peer-Consensus-Alignment
-Federated learning trains a shared model on data that stay with the clients, and the server only sees model updates. Some of these updates are unreliable. FedAvg trusts them in proportion to their data size. We propose FedAlign, a server-side aggregation rule that weights each client by how well its update agrees with a consensus of its peers
+
+Paper title: FedAlign-Robust-Federated-Learning-via-Peer-Consensus-Alignment
+
+Authors: Rakib Ul Haque and Panagiotis (Panos P.) Markopoulos
+
+Affiliation: The University of Texas at San Antonio
+
+Emails: rakibul.haque@utsa.edu; panagiotis.markopoulos@utsa.edu
+
+Code by: rakibul.haque@utsa.edu
